@@ -2,12 +2,12 @@
 
 『ブルーアーカイブ』のAP・青輝石・クレジットを画面から読み取り、毎日の変化を記録する非公式のWindowsアプリです。ゲーム運営・開発会社とは関係ありません。
 
-**初回リリース準備中**　｜　[更新履歴](https://github.com/T3TR4NW/BA_Monitor_Public/releases)　｜　[操作説明書](guide.txt)　｜　[利用規約・免責事項](TERMS.md)
+**[ダウンロード・更新履歴](https://github.com/T3TR4NW/BA_Monitor_Public/releases)**　｜　[操作説明書](guide.txt)　｜　[利用規約・免責事項](TERMS.md)
 
 ## はじめ方
 1. [利用規約・免責事項](TERMS.md)と[ゲームの利用規約](https://bluearchive.jp/terms)を確認してください。
 2. Windows 10 / 11（64ビット）に Tesseract OCR と英語データをインストールします。導入済みならそのまま使えます。
-3. ZIPをすべて展開して BAMonitorPublic.exe を起動します。EXEは未署名です。入手元と配布ページのチェックサムを確認してください。
+3. 配布ページの「Assets」から BAMonitorPublic.zip を選びます。リリースが表示されない場合は配布準備中です。ZIPをすべて展開して BAMonitorPublic.exe を起動します。EXEは未署名です。入手元と配布ページのチェックサムを確認してください。
 4. ゲームで3項目が見える画面を開き、アプリの対象ウィンドウと読み取り結果を確認します。
 
 Python、GitHubアカウント、GitHub CLIは不要です。次回からアプリ内の「更新」で新しい公開版を確認できます。
